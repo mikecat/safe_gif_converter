@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja" style="min-width: 100vw; min-height: 100vh; margin: 0; padding: 0;">
+	<head>
+		<meta charset="UTF-8">
+		<title>安全GIF変換機</title>
+		<link rel="icon" href="safe_gif.ico" sizes="16x16">
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<meta name="description" content="画像をGIF形式に変換します。圧縮を行わないため、圧縮に関するUnisys社の特許の影響を受けません。">
+		<script src="safe_gif_converter.js"></script>
+	</head>
+	<body style="min-width: 100vw; min-height: 100vh; box-sizing: border-box; margin: 0; padding: 1em 0.5em;">
+		<h1 style="margin-top: 0;">安全GIF変換機</h1>
+		<p>
+			画像をGIF形式に変換します。<br>
+			処理はブラウザ上で行い、外部に画像などのデータを送信しません。
+		</p>
+		<p>
+			変換処理にはWindowsのペイントであらかじめ作成した圧縮データを用い、本アプリケーションは圧縮処理を行いません。<br>
+			そのため、圧縮に関するUnisys社の特許の影響を受けません。
+		</p>
+		<hr>
+		<p>
+			<button type="button" id="start" style="font-size: 150%;">画像を選択</button><br>
+			またはこのページに画像をドロップして変換
+		</p>
+		<ul id="results">
+			<li>ここから変換結果をダウンロードできます</li>
+		</ul>
+	</body>
+</html>
